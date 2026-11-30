@@ -21,8 +21,6 @@
     <!-- The website stylesheet -->
     <link rel="stylesheet" href="style.css" />
 
-    <!-- The website JavaScript file -->
-    <script src="script.js"></script>
     
   </head>
   <link
@@ -47,6 +45,23 @@ height: 100%; /* Ensure the body takes up the full height */
     </div>
     <div class="center-screen">
       <button id="omori-btn" onclick="e()">
+        <script>
+          var pages = ["Contents.html","Lorem.html","",]
+
+          const btnn = document.getElementById("omori-btn"); // Get the button from the page
+
+            // Detect clicks on the button
+          function e() {
+              btnn.style.filter = "invert(100%)";
+              function next(){
+                document.location.href = pages[0];
+              }
+              const mytimeout2 = setTimeout(next, 800);
+              document.getElementById("White").loop = true; 
+              
+            };
+
+        </script>
         <img
           src="images/Bulb.png"
           width="150" height="200" />
