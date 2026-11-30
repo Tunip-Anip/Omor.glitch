@@ -5,22 +5,18 @@ var pages = ["Contents.html","Lorem.html","",]
 
 
 const btnn = document.getElementById("omori-btn"); // Get the button from the page
-if (btnn) {
+
   // Detect clicks on the button
-  btnn.onclick = function () {
+function e() {
     btnn.style.filter = "invert(100%)";
-    function pausegif() {
-      btnn.src =
-        "https://cdn.glitch.global/6eca133f-bf1e-45fc-b924-8892659d88c7/ezgif.com-animated-gif-maker.gif?v=1737086054827"};
     function next(){
       document.location.href = pages[0];
     }
-    const mytimeout = setTimeout(pausegif, 700);
     const mytimeout2 = setTimeout(next, 800);
     document.getElementById("White").loop = true; 
     
   };
-}
+
 
 const btnnn = document.getElementById("nexthand"); // Get the button from the page
 if (btnnn) {
